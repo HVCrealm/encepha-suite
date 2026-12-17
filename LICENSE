@@ -1,0 +1,95 @@
+Encepha Suite — Proprietary Licence
+
+Copyright © 2026 NECO Foundation / Dr. Harshvardhan Chopra.
+All rights reserved.
+
+Encepha Suite, its website, documentation, manuals, artwork, and all
+associated materials (together, the "Software") are the proprietary
+property of NECO Foundation and Dr. Harshvardhan Chopra. No part of
+the Software may be copied, reproduced, modified, adapted,
+translated, distributed, sublicensed, sold, rented, leased, publicly
+displayed, or used to create derivative works, in whole or in part,
+by any means, without the prior written permission of NECO
+Foundation, except as expressly permitted below or by applicable law
+that cannot be excluded by agreement.
+
+Permitted use
+-------------
+Subject to the NECO Foundation agreements accepted at account creation
+and first sign-in (NECO Account Terms of Service, Privacy Policy,
+Acceptable Use, Consent & Data-Processing Notice, Liability / As-Is /
+No-Warranty Agreement, Encepha Suite Terms, and Medical Disclaimer &
+Clinical Responsibility), an authorised user may install and use the
+Software on their own computer for their own clinical/research
+decision-support and education purposes. This licence grants no
+ownership rights and no rights in the "Encepha Suite" or "NECO
+Foundation" names, logos, or marks.
+
+Restrictions
+------------
+You may not, except with prior written permission of NECO Foundation:
+(a) copy, redistribute, or share the Software or its installers;
+(b) modify, adapt, or create derivative works of the Software;
+(c) reverse engineer, decompile, disassemble, or otherwise attempt to
+    derive the source code or underlying ideas of the Software, except
+    to the limited extent applicable law expressly permits despite
+    this restriction;
+(d) remove, alter, or obscure any copyright, licence, or attribution
+    notice;
+(e) circumvent account, update, or access controls in the Software;
+(f) use the Software to provide a competing service or product.
+
+Service and repair
+------------------
+Service and repair authority for Encepha Suite resides with NECO
+Foundation alone. Only NECO Foundation (or a party it authorises in
+writing) may service, repair, patch, or modify the Software.
+Third-party repair or modification is not authorised and may end
+support. Support: neco@hvcrealm.com.
+
+Clinical responsibility
+-----------------------
+Encepha Suite is clinician decision-support and education software
+only. It does not diagnose, prescribe, or provide dosing, and it does
+not replace clinical judgement. The final diagnosis and all clinical
+decisions are the responsibility of the treating clinician. Knowledge
+content is seed material pending clinician review; no clinical
+accuracy or regulatory clearance is claimed.
+
+As-is, no warranty, limitation of liability
+-------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY
+OR GUARANTEE OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, ACCURACY, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, NECO FOUNDATION, DR. HARSHVARDHAN CHOPRA
+PERSONALLY, AND ANYONE RELATED TO NECO FOUNDATION (INCLUDING
+FOUNDERS, DIRECTORS, OFFICERS, STAFF, TEAM MEMBERS, CONTRIBUTORS,
+PARTNERS, AGENTS, AND LICENSORS) SHALL NOT BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE
+SOFTWARE OR ITS USE, CONSISTENT WITH THE LIABILITY / AS-IS /
+NO-WARRANTY AGREEMENT ACCEPTED BY THE USER. NOTHING IN THIS LICENCE
+EXCLUDES LIABILITY THAT CANNOT BE EXCLUDED BY LAW. If any provision
+of this licence is held unenforceable, the remaining provisions
+continue in full effect.
+
+Third-party components
+----------------------
+The Software includes third-party open-source components (for example
+Tauri, Rust and JavaScript libraries, and openly licensed data and
+models) which remain under their own respective licences; those
+licences govern those components only and do not extend to the
+Software as a whole. Licensed clinical instruments referenced by the
+Software (such as MoCA) are supported as score recorders only; no
+licensed test items are included, and those instruments remain the
+property of their respective owners.
+
+Termination
+-----------
+This licence terminates automatically if you breach its terms or the
+NECO Foundation agreements. On termination you must stop using and
+delete the Software; your patient data remains yours and is not
+deleted by uninstalling.
+
+Contact: NECO Foundation — neco@hvcrealm.com
+https://neco.hvcrealm.com · https://encepha.neco.hvcrealm.com
